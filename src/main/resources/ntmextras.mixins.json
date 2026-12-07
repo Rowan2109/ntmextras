@@ -3,6 +3,6 @@
   "minVersion": "0.8",
   "package": "net.mcwarfare.ntmextras.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["DhChunkySetupMixin"],
+  "mixins": ["DhChunkySetupMixin", "ThrowableStuckMixin", "ArtilleryShellOnShellMixin"],
   "injectors": { "defaultRequire": 0 }
 }
